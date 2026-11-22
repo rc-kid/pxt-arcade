@@ -1,0 +1,45 @@
+{
+    "name": "hw---kiddo",
+    "description": "kidDo handheld (mk3), RP2350",
+    "files": [
+        "config.ts",
+        "init.ts",
+        "basepins.d.ts",
+        "device.d.ts",
+        "shims.d.ts",
+        "enums.d.ts",
+        "kiddo.cpp",
+        "KiddoIoMcu.h",
+        "KiddoIoMcu.cpp"
+    ],
+    "card": {
+        "name": "kidDo",
+        "description": "Open source handheld for kids with game cartridges, based on Raspberry Pi RP2350",
+        "learnMoreUrl": "https://github.com/rc-kid/kiddo",
+        "cardType": "hw",
+        "imageUrl": "/static/hardware/rpi-pico.jpg"
+    },
+    "compileServiceVariant": "rp2350",
+    "dependencies": {
+        "core---rp2040": "file:../core---rp2040",
+        "screen---kiddo": "file:../screen---kiddo",
+        "mixer---kiddo": "file:../mixer---kiddo",
+        "game": "file:../game"
+    },
+    "public": true,
+    "skipLocalization": true,
+    "additionalFilePath": "../hw",
+    "experimentalHw": true,
+    "yotta": {
+        "config": {
+            "DEVICE_USB": 1,
+            "DEVICE_WEBUSB": 1,
+            "PICO_XOSC_STARTUP_DELAY_MULTIPLIER": 128,
+            "PICO_FLASH_SIZE_BYTES": 16777216
+        }
+    },
+    "hidden": true,
+    "dalDTS": {
+        "corePackage": "../core---rp2040"
+    }
+}

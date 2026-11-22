@@ -85,6 +85,7 @@
         "libs/hw---samd51adafruit",
         "libs/hw---stm32f401",
         "libs/hw---rp2040",
+        "libs/hw---kiddo",
         "libs/hw---vm",
         "libs/keyboard",
         "libs/light",
@@ -98,6 +99,7 @@
         "libs/mixer---samd",
         "libs/mixer---stm32",
         "libs/mixer---rp2040",
+        "libs/mixer---kiddo",
         "libs/mouse",
         "libs/mqtt",
         "libs/multiplayer",
@@ -113,6 +115,7 @@
         "libs/screen---ext",
         "libs/screen---linux",
         "libs/screen---st7735",
+        "libs/screen---kiddo",
         "libs/serial",
         "libs/serial---linux",
         "libs/servo",
@@ -135,7 +138,8 @@
             "libs/hw---samd51",
             "libs/hw---samd51adafruit",
             "libs/hw---stm32f401",
-            "libs/hw---rp2040"
+            "libs/hw---rp2040",
+            "libs/hw---kiddo"
         ],
         "extensions": [
             "libs/accelerometer",
@@ -441,8 +445,8 @@
             "compileService": {
                 "codalTarget": {
                     "name": "codal-pico2",
-                    "url": "https://github.com/lancaster-university/codal-pico2",
-                    "branch": "v0.0.1",
+                    "url": "https://github.com/rc-kid/codal-pico2",
+                    "branch": "rp2350",
                     "type": "git"
                 },
                 "gittag": "v0.9.0",
