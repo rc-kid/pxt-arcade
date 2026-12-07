@@ -19,9 +19,9 @@
     "card": {
         "name": "kidDo",
         "description": "Open source handheld for kids with game cartridges, based on Raspberry Pi RP2350",
-        "learnMoreUrl": "https://github.com/rc-kid/kiddo",
+        "learnMoreUrl": "https://kid-do.org",
         "cardType": "hw",
-        "imageUrl": "/static/hardware/rpi-pico.jpg"
+        "imageUrl": "/static/hardware/kiddo.jpg"
     },
     "compileServiceVariant": "rp2350",
     "codal": {
@@ -30,7 +30,6 @@
         ]
     },
     "skipLocalization": true,
-    "experimentalHw": true,
     "yotta": {
         "config": {
             "DEVICE_USB": 1,
