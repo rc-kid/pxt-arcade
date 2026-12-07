@@ -1,0 +1,37 @@
+{
+    "name": "mixer---kiddo",
+    "description": "Sound output for the kidDo handheld (NAU88C22 codec over I2S), using kidDo's own driver from the codal-kiddo CODAL library",
+    "dependencies": {
+        "core": "file:../core"
+    },
+    "files": [
+        "SoundOutput.h",
+        "sound.cpp",
+        "melody.h",
+        "melody.cpp",
+        "melody.ts",
+        "piano.ts",
+        "legacy.ts",
+        "ns.ts",
+        "targetoverrides.ts",
+        "music.ts",
+        "soundEffect.ts",
+        "instrument.ts",
+        "sequencer.ts",
+        "playable.ts",
+        "pxtparts.json",
+        "headphone.svg",
+        "kiddo_sound.cpp"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "public": true,
+    "additionalFilePath": "../../node_modules/pxt-common-packages/libs/mixer---kiddo",
+    "hidden": true,
+    "codal": {
+        "libraries": [
+            "rc-kid/codal-kiddo#v0.2.0"
+        ]
+    }
+}
