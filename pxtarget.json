@@ -825,6 +825,7 @@
         "termsOfUseUrl": "https://go.microsoft.com/fwlink/?LinkID=206977",
         "githubUrl": "https://github.com/microsoft/pxt-arcade",
         "boardName": "Arcade",
+        "checkForHwVariantWebUSB": true,
         "addNewTypeScriptFile": true,
         "docMenu": [
             {
