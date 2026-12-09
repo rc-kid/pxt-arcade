@@ -26,7 +26,7 @@
     "compileServiceVariant": "rp2350",
     "codal": {
         "libraries": [
-            "rc-kid/codal-kiddo#v0.2.0"
+            "rc-kid/codal-kiddo#v0.2.1"
         ]
     },
     "skipLocalization": true,

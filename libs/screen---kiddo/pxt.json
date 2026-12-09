@@ -27,7 +27,7 @@
     "hidden": true,
     "codal": {
         "libraries": [
-            "rc-kid/codal-kiddo#v0.2.0"
+            "rc-kid/codal-kiddo#v0.2.1"
         ]
     }
 }
