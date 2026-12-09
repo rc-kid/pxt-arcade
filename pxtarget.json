@@ -399,6 +399,7 @@
                 "hasHex": true,
                 "openocdScript": "???",
                 "flashChecksumAddr": 0,
+                "flashStart": 268435456,
                 "flashEnd": 2097152,
                 "uf2Family": "0xe48bff56"
             },
@@ -420,6 +421,7 @@
                 "hasHex": true,
                 "openocdScript": "source [find interface/cmsis-dap.cfg]; source [find target/rp2350.cfg]",
                 "flashChecksumAddr": 0,
+                "flashStart": 268435456,
                 "flashEnd": 16777216,
                 "uf2Family": "0xe48bff59"
             },
