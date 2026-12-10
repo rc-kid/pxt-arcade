@@ -177,3 +177,27 @@ span.blocklyTreeLabel {
         color: #324a61;
     }
 }
+
+/*******************************
+        kidDo branding
+*******************************/
+
+// kidDo's brand font, as on kid-do.org: Baloo 2 ExtraBold, latin subset, served with the editor
+// (docs/static/fonts/baloo2, SIL Open Font License, see OFL.txt there) rather than from Google Fonts
+@font-face {
+    font-family: "Baloo 2";
+    font-style: normal;
+    font-weight: 800;
+    font-display: swap;
+    src: url("/static/fonts/baloo2/Baloo2-ExtraBold-latin.woff2") format("woff2");
+}
+
+// "kidDo" in the header, where Microsoft's logo was (appTheme.organization, shown as text without an organization
+// logo): in the brand font, with some room before the divider, and also on small monitors, where the target hides
+// the other .name (the "MakeCode Arcade" text, replaced by "MakeCode")
+#mainmenu .ui.item.logo.organization .name {
+    display: block;
+    font-family: "Baloo 2", @segoeUIFont;
+    font-weight: 800;
+    margin-right: 0.35em;
+}
