@@ -15,6 +15,16 @@
 namespace pxt {
 // screen---kiddo
 void setScreenBrightness(int level);
+
+// kidDo's USB names (shown e.g. in the browser's device chooser), instead of the chip's: core/usb.cpp sets them from
+// the model in UF2_INFO_TXT ("Raspberry Pi RP2350 (app)"), then calls this board hook before USB starts
+void platform_usb_init() {
+    static const char *names[3];
+    names[0] = "kidDo";                             // manufacturer
+    names[1] = "kidDo (Makecode Arcade Cartridge)"; // product
+    names[2] = usb.stringDescriptors[2];            // serial number, as core/usb.cpp made it
+    usb.stringDescriptors = names;
+}
 } // namespace pxt
 
 namespace kiddo {
